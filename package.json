@@ -1,0 +1,16 @@
+{
+  "name": "oauth2-mock-server",
+  "version": "1.0.0",
+  "description": "Lightweight OAuth2 mock server for testing",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "fastify": "^4.24.3"
+  },
+  "keywords": ["oauth2", "mock", "testing"],
+  "author": "",
+  "license": "MIT"
+}

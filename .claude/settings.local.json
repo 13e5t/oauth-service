@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git reset:*)",
+      "Bash(timeout 10 npm start)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
